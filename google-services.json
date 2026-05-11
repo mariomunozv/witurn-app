@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "994731026391",
+    "project_id": "witurn-f27cf",
+    "storage_bucket": "witurn-f27cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994731026391:android:6f71b558d35862908f0d92",
+        "android_client_info": {
+          "package_name": "cl.witurn.witurn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "994731026391-15m9srrkvgotfsp40teevrk1qp386dui.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "cl.witurn.witurn",
+            "certificate_hash": "50736435c65ff4ad52fc4add45634996d2085b29"
+          }
+        },
+        {
+          "client_id": "994731026391-eo3mupchq8bp6l6drcnmo3jbo71t6equ.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "cl.witurn.witurn",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "994731026391-e94263e6bn7e9rdp5lc3c2slsn67eljf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQBL2z569n0vSMhVzaqd70BAXcG5mwS2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "994731026391-e94263e6bn7e9rdp5lc3c2slsn67eljf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "994731026391-g3uve5adlhj2fo5fbiherlv5divj91c0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "cl.witurn.witurn"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
